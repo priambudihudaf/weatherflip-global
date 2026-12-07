@@ -1,7 +1,7 @@
 name: WeatherFlip historical backfill
 on:
   schedule:
-    - cron: '12 1,7,13,19 * * *'
+    - cron: '12 0,1,3,4,6,7,9,10,12,13,14,16,18,19,21,22 * * *'
   workflow_dispatch:
     inputs:
       max_months:
@@ -37,7 +37,7 @@ jobs:
       - run: python -m unittest discover -s tests -v
       - name: Backfill and checkpoint each month
         env:
-          MAX_MONTHS: ${{ inputs.max_months || (github.event_name == 'push' && '1') || '4' }}
+          MAX_MONTHS: ${{ inputs.max_months || '4' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
