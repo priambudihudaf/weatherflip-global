@@ -6,7 +6,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 
 SCHEMA = pa.schema([
-    ("timestamp_utc", pa.timestamp("s", tz="UTC")),
+    ("timestamp_utc", pa.timestamp("ms", tz="UTC")),
     ("city_id", pa.string()),
     ("temperature_2m", pa.float64()),
     ("precipitation", pa.float64()),
@@ -18,7 +18,7 @@ SCHEMA = pa.schema([
     ("returned_latitude", pa.float64()),
     ("returned_longitude", pa.float64()),
     ("returned_elevation_m", pa.float64()),
-    ("retrieved_at_utc", pa.timestamp("s", tz="UTC")),
+    ("retrieved_at_utc", pa.timestamp("ms", tz="UTC")),
 ], metadata={
     b"source": b"ECMWF IFS via Open-Meteo Historical Weather API",
     b"units": b"temperature_2m:C; precipitation:mm preceding hour; relative_humidity_2m:%; wind_speed_10m:m/s",
