@@ -6,6 +6,7 @@ How quickly does air temperature rise or fall in different climates? WeatherFlip
 
 ## Daily data
 - [City catalogue](data/cities.csv): 50 candidate city-centre points, five in each of 10 proposed climate sampling groups. Exact Köppen–Geiger classes are not yet verified.
+- [Hourly source archive](data/raw_hourly): unrounded API values for complete published city-days plus up to three preceding UTC hours, compressed monthly Parquet. See methodology for coverage and provenance.
 - [Daily city dataset](data/daily_weatherflip.csv): one row per city and local date.
 - [Event details](data/daily_events.csv): six rows per city-date (three windows, two directions).
 - [Daily leaderboard](data/daily_leaderboard.csv): ranked absolute flips, by local-date label and window.
@@ -18,7 +19,7 @@ Python 3.11+; install `pip install -r requirements.txt`.
 Run tests: `python -m unittest discover -s tests -v`.
 Fetch recent complete local days: `python -m src.update`.
 Backfill a month: `python -m src.update --start 2017-01-01 --end 2017-01-31`.
-The GitHub Actions workflow supports manual date ranges (up to 31 days per run) and a daily refresh of the latest three completed dates. Backfill progressively, respecting API quotas; 2017 onward is the target, not verified coverage. Failed/incomplete temperature days do not overwrite complete prior rows. Historical gaps outside the refresh window require manual backfill.
+The GitHub Actions workflow supports manual date ranges (up to 31 days per run) and a daily refresh of the latest three completed dates. Backfill progressively, respecting API quotas; 2017 onward is the target, not verified coverage. Failed/incomplete temperature days do not overwrite complete prior rows. Historical gaps outside the refresh window require manual backfill. Hourly files begin with the first successful archive-enabled run; earlier daily records may lack hourly coverage until re-fetched. No full historical backfill has been started.
 
 ## Scientific design
 See [methodology](METHODOLOGY.md). Candidate locations are purposive, not representative global sampling. No claim of novelty, observational accuracy or trend significance is made. Climate assignments must be checked before climate-group inference.

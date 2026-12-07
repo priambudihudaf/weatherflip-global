@@ -7,6 +7,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
+from src.raw_hourly import records as hourly_records, persist as persist_hourly
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -165,20 +166,26 @@ def main():
     start=args.start or end-timedelta(days=2)
     if start<date(2017,1,1) or end>latest or not 0<=(end-start).days<=30:
         parser.error("Choose 1–31 completed local dates from 2017 onward")
-    daily,events=[],[]
+    daily,events,raw=[],[],[]
     with requests.Session() as session:
         for c in cities:
             rows,meta=fetch(c,start,end,session)
+            retrieved=datetime.now(UTC).isoformat(timespec="seconds")
+            accepted_hours=set()
+            tz=ZoneInfo(c["timezone"])
             for i in range((end-start).days+1):
                 day=start+timedelta(days=i)
-                d,es=summarize(c,day,rows,meta,datetime.now(UTC).isoformat(timespec="seconds"))
+                d,es=summarize(c,day,rows,meta,retrieved)
                 if d:
                     daily.append(d); events.extend(es)
+                    accepted_hours.update(t-k*HOUR for t in endpoints(day,tz) for k in range(4))
                 else:
                     print("Incomplete temperature coverage",c["city_id"],day,flush=True)
+            raw.extend(hourly_records(c,rows,accepted_hours,meta,MODEL,retrieved))
             time.sleep(0.3)
     if not daily:
         raise RuntimeError("No complete city-days; nothing published")
+    persist_hourly(DATA/"raw_hourly",raw)
     dpath=DATA/"daily_weatherflip.csv"
     epath=DATA/"daily_events.csv"
     daily=merge(read_csv(dpath),daily,("date","city_id"))
