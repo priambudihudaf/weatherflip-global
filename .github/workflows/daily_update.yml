@@ -1,0 +1,55 @@
+name: WeatherFlip daily update
+on:
+  schedule:
+    - cron: '37 15 * * *'
+  workflow_dispatch:
+    inputs:
+      start:
+        description: 'Optional start date (YYYY-MM-DD), up to 31 days'
+        required: false
+        type: string
+      end:
+        description: 'Optional end date (YYYY-MM-DD)'
+        required: false
+        type: string
+  push:
+    paths:
+      - 'src/**'
+      - 'tests/**'
+      - 'requirements.txt'
+      - 'data/cities.csv'
+      - '.github/workflows/daily_update.yml'
+permissions:
+  contents: write
+concurrency:
+  group: weatherflip-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Fetch and calculate
+        env:
+          START_DATE: ${{ inputs.start }}
+          END_DATE: ${{ inputs.end }}
+        run: |
+          args=()
+          if [ -n "$START_DATE" ]; then args+=(--start "$START_DATE"); fi
+          if [ -n "$END_DATE" ]; then args+=(--end "$END_DATE"); fi
+          python -m src.update "${args[@]}"
+      - name: Publish data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/daily_weatherflip.csv data/daily_events.csv data/LATEST.md
+          if [ -f data/daily_leaderboard.csv ]; then git add data/daily_leaderboard.csv; fi
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update WeatherFlip daily data"
+          git push

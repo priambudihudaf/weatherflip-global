@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this repository and the upstream data provider."
+title: "WeatherFlip Global"
+type: dataset
+authors:
+  - family-names: Firmani
+    given-names: Priambudi Huda
+repository-code: https://github.com/priambudihudaf/weatherflip-global
+license: CC-BY-4.0
