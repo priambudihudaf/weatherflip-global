@@ -1,0 +1,42 @@
+name: WeatherFlip historical backfill
+on:
+  schedule:
+    - cron: '12 1,7,13,19 * * *'
+  workflow_dispatch:
+    inputs:
+      max_months:
+        description: 'Months to attempt (1–4)'
+        required: false
+        default: '4'
+        type: choice
+        options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+  push:
+    paths:
+      - '.github/workflows/historical_backfill.yml'
+permissions:
+  contents: write
+concurrency:
+  group: weatherflip-data
+  cancel-in-progress: false
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Backfill and checkpoint each month
+        env:
+          MAX_MONTHS: ${{ inputs.max_months || (github.event_name == 'push' && '1') || '4' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -m src.backfill --max-months "$MAX_MONTHS" --publish

@@ -8,6 +8,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
 from src.raw_hourly import records as hourly_records, persist as persist_hourly
+from src.history import publish as publish_history
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
@@ -186,12 +187,7 @@ def main():
     if not daily:
         raise RuntimeError("No complete city-days; nothing published")
     persist_hourly(DATA/"raw_hourly",raw)
-    dpath=DATA/"daily_weatherflip.csv"
-    epath=DATA/"daily_events.csv"
-    daily=merge(read_csv(dpath),daily,("date","city_id"))
-    events=merge(read_csv(epath),events,("date","city_id","window_hours","direction"))
-    ranks,coverage=leaderboard(daily,events)
-    write_csv(dpath,daily);write_csv(epath,events);write_csv(DATA/"daily_leaderboard.csv",ranks)
+    daily,ranks,coverage=publish_history(DATA,daily,events,read_csv,write_csv,merge,leaderboard)
     day=max(coverage)
     lines=["# Latest WeatherFlip report","",f"Local date: {day} | Cities available: {coverage[day]}/50",
            "", "Model estimates; local dates are not simultaneous. Provisional climate groups.", "",
@@ -201,7 +197,7 @@ def main():
         if r["date"]==day and r["rank"]<=5:
             lines.append(f'| {r["window_hours"]}h | {r["rank"]} | {r["city"]} | {r["direction"]} | {r["delta_c"]} | {r["end_local"]} |')
     (DATA/"LATEST.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
-    print(f"Stored {len(daily)} complete city-days; latest {day}: {coverage[day]}/50")
+    print(f"Stored {len(daily)} recent complete city-days; latest {day}: {coverage[day]}/50")
 
 if __name__=="__main__":
     main()

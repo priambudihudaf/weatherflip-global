@@ -1,4 +1,4 @@
-# Methodology v0.2 (storage extension; flip definition unchanged)
+# Methodology v0.3 (partitioned history; flip definition unchanged)
 
 ## Source and sampling
 Request explicit model `ecmwf_ifs` from Open-Meteo archive API, no fallback to best-match. Hourly 2 m temperature (°C), precipitation (mm in preceding hour), 2 m relative humidity (%), 10 m wind speed (m/s). Fixed approximate city-centre coordinates, land cell selection, provider default elevation correction. Store returned coordinates/elevation and retrieval timestamp in daily rows. Grid estimates are not station measurements. Model upgrades, interpolation and terrain may affect changes; do not infer long-term trends without checks. Source documentation describes IFS availability since 2017; actual availability is tested at ingestion.
@@ -20,6 +20,9 @@ daily_weatherflip.csv: city ID, city, country, local date, proposed group, verif
 daily_events.csv: city/date/window/direction, signed delta, UTC and local start/end, endpoint temperatures, precipitation, RH change, max wind. Nulls represent absent direction or unavailable context.
 daily_leaderboard.csv: one largest absolute event per city-date-window, ranked across cities with available complete rows (ties use city ID). Includes coverage count. Local-date comparisons are not synchronous UTC comparisons.
 All CSVs are upserted by stable keys, recent days may be revised, Git history preserves commits (not all upstream vintages). Generated report uses the latest available date and explicitly labels its city coverage, including partial coverage. All source values are estimates.
+
+## Historical partitions and backfill
+Canonical derived data use `data/history/YYYY/MM/` (local date month) with the same three CSV filenames and schemas. Root CSVs are views of the latest 31 local calendar dates; earlier root records are migrated into the canonical partitions on first run. Raw Parquet months use UTC, so month boundaries need not match. A local month is complete in the backfill tracker when all expected date-city pairs have accepted daily records; the tracker is not an independent raw-data validation. Target begins 2017-01-02 to exclude incomplete boundary day at source start; the daily updater handles the most recent three completed local dates. Missing days remain visible as gaps. Each backfill run attempts at most four months, prioritizing untouched months and then partial months. Each successful attempt is committed separately in CI; an API error stops the batch. Existing partial data are retained. No model substitution or interpolation is performed.
 
 ## Limitations
 Hourly model output can smooth short events. The sampling catalogue and method are preliminary; no observation validation, rarity threshold or exhaustive novelty audit. A fixed point is not a city-wide average.
