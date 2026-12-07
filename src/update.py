@@ -30,7 +30,7 @@ def rounded(v):
 
 def fetch(city, start, end, session):
     params = dict(latitude=city["latitude"], longitude=city["longitude"],
-                  start_date=str(start-timedelta(days=2)), end_date=str(end+timedelta(days=1)),
+                  start_date=str(max(date(2017,1,1),start-timedelta(days=2))), end_date=str(end+timedelta(days=1)),
                   hourly=",".join(VARS), models=MODEL, timezone="GMT",
                   temperature_unit="celsius", wind_speed_unit="ms", precipitation_unit="mm",
                   cell_selection="land")

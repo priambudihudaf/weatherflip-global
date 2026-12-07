@@ -14,7 +14,7 @@ Context: precipitation summed over the h preceding-hour intervals ending at t; R
 daily_weatherflip.csv: city ID, city, country, local date, proposed group, verified class, expected/valid endpoints, six signed extrema (degrees C), returned grid metadata, model, retrieved UTC.
 daily_events.csv: city/date/window/direction, signed delta, UTC and local start/end, endpoint temperatures, precipitation, RH change, max wind. Nulls represent absent direction or unavailable context.
 daily_leaderboard.csv: one largest absolute event per city-date-window, ranked across cities with available complete rows (ties use city ID). Includes coverage count. Local-date comparisons are not synchronous UTC comparisons.
-All CSVs are upserted by stable keys, recent days may be revised, Git history preserves commits (not all upstream vintages). Generated report uses latest date with all cities, if available; otherwise labels partial coverage. All source values are estimates.
+All CSVs are upserted by stable keys, recent days may be revised, Git history preserves commits (not all upstream vintages). Generated report uses the latest available date and explicitly labels its city coverage, including partial coverage. All source values are estimates.
 
 ## Limitations
 Hourly model output can smooth short events. The sampling catalogue and method are preliminary; no observation validation, rarity threshold or exhaustive novelty audit. A fixed point is not a city-wide average.
