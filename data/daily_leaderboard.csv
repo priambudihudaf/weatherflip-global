@@ -899,3 +899,153 @@ date,window_hours,rank,city_id,city,country_iso3,direction,delta_c,cities_availa
 2026-12-08,3,48,yellowknife,Yellowknife,CAN,warming,1.2,50,2026-12-08T14:00:00-06:00
 2026-12-08,3,49,moscow,Moscow,RUS,cooling,-1.0,50,2026-12-08T03:00:00+03:00
 2026-12-08,3,50,amsterdam,Amsterdam,NLD,cooling,-0.9,50,2026-12-08T09:00:00+01:00
+2026-12-09,1,1,windhoek,Windhoek,NAM,cooling,-9.4,50,2026-12-09T18:00:00+02:00
+2026-12-09,1,2,kuala_lumpur,Kuala Lumpur,MYS,cooling,-5.4,50,2026-12-09T16:00:00+08:00
+2026-12-09,1,3,bogor,Bogor,IDN,cooling,-5.0,50,2026-12-09T13:00:00+07:00
+2026-12-09,1,4,brasilia,Brasilia,BRA,warming,4.2,50,2026-12-09T09:00:00-03:00
+2026-12-09,1,5,buenos_aires,Buenos Aires,ARG,cooling,-3.8,50,2026-12-09T19:00:00-03:00
+2026-12-09,1,6,darwin,Darwin,AUS,warming,3.8,50,2026-12-09T09:30:00+09:30
+2026-12-09,1,7,los_angeles,Los Angeles,USA,warming,3.7,50,2026-12-09T09:00:00-08:00
+2026-12-09,1,8,athens,Athens,GRC,warming,3.4,50,2026-12-09T10:00:00+02:00
+2026-12-09,1,9,phoenix,Phoenix,USA,warming,3.2,50,2026-12-09T10:00:00-07:00
+2026-12-09,1,10,conakry,Conakry,GIN,warming,3.1,50,2026-12-09T09:00:00+00:00
+2026-12-09,1,11,sofia,Sofia,BGR,warming,3.1,50,2026-12-09T00:00:00+02:00
+2026-12-09,1,12,jaipur,Jaipur,IND,warming,2.9,50,2026-12-09T09:30:00+05:30
+2026-12-09,1,13,brisbane,Brisbane,AUS,cooling,-2.8,50,2026-12-09T14:00:00+10:00
+2026-12-09,1,14,denver,Denver,USA,warming,2.8,50,2026-12-09T08:00:00-07:00
+2026-12-09,1,15,mumbai,Mumbai,IND,warming,2.8,50,2026-12-09T09:30:00+05:30
+2026-12-09,1,16,cape_town,Cape Town,ZAF,cooling,-2.7,50,2026-12-09T20:00:00+02:00
+2026-12-09,1,17,jakarta,Jakarta,IDN,cooling,-2.7,50,2026-12-09T13:00:00+07:00
+2026-12-09,1,18,nairobi,Nairobi,KEN,cooling,-2.7,50,2026-12-09T17:00:00+03:00
+2026-12-09,1,19,singapore,Singapore,SGP,warming,2.7,50,2026-12-09T09:00:00+08:00
+2026-12-09,1,20,ulaanbaatar,Ulaanbaatar,MNG,cooling,-2.7,50,2026-12-09T17:00:00+08:00
+2026-12-09,1,21,chittagong,Chittagong,BGD,warming,2.5,50,2026-12-09T09:00:00+06:00
+2026-12-09,1,22,accra,Accra,GHA,warming,2.4,50,2026-12-09T09:00:00+00:00
+2026-12-09,1,23,lisbon,Lisbon,PRT,warming,2.4,50,2026-12-09T12:00:00+00:00
+2026-12-09,1,24,abu_dhabi,Abu Dhabi,ARE,cooling,-2.3,50,2026-12-09T13:00:00+04:00
+2026-12-09,1,25,kupang,Kupang,IDN,warming,2.3,50,2026-12-09T08:00:00+08:00
+2026-12-09,1,26,rome,Rome,ITA,warming,2.3,50,2026-12-09T11:00:00+01:00
+2026-12-09,1,27,iquitos,Iquitos,PER,cooling,-2.2,50,2026-12-09T18:00:00-05:00
+2026-12-09,1,28,miami,Miami,USA,warming,2.1,50,2026-12-09T09:00:00-05:00
+2026-12-09,1,29,sharjah,Sharjah,ARE,warming,2.1,50,2026-12-09T10:00:00+04:00
+2026-12-09,1,30,yakutsk,Yakutsk,RUS,cooling,-2.1,50,2026-12-09T21:00:00+09:00
+2026-12-09,1,31,jeddah,Jeddah,SAU,warming,2.0,50,2026-12-09T09:00:00+03:00
+2026-12-09,1,32,chicago,Chicago,USA,warming,1.9,50,2026-12-09T11:00:00-06:00
+2026-12-09,1,33,bangkok,Bangkok,THA,warming,1.8,50,2026-12-09T09:00:00+07:00
+2026-12-09,1,34,melbourne,Melbourne,AUS,warming,1.7,50,2026-12-09T09:00:00+11:00
+2026-12-09,1,35,kiruna,Kiruna,SWE,cooling,-1.6,50,2026-12-09T01:00:00+01:00
+2026-12-09,1,36,auckland,Auckland,NZL,warming,1.4,50,2026-12-09T08:00:00+13:00
+2026-12-09,1,37,houston,Houston,USA,cooling,-1.3,50,2026-12-09T18:00:00-06:00
+2026-12-09,1,38,riyadh,Riyadh,SAU,cooling,-1.3,50,2026-12-09T00:00:00+03:00
+2026-12-09,1,39,toronto,Toronto,CAN,warming,1.3,50,2026-12-09T11:00:00-05:00
+2026-12-09,1,40,manaus,Manaus,BRA,warming,1.1,50,2026-12-09T11:00:00-04:00
+2026-12-09,1,41,shanghai,Shanghai,CHN,warming,0.9,50,2026-12-09T12:00:00+08:00
+2026-12-09,1,42,tromso,Tromso,NOR,warming,0.9,50,2026-12-09T19:00:00+01:00
+2026-12-09,1,43,fairbanks,Fairbanks,USA,cooling,-0.8,50,2026-12-09T06:00:00-09:00
+2026-12-09,1,44,london,London,GBR,cooling,-0.8,50,2026-12-09T22:00:00+00:00
+2026-12-09,1,45,tokyo,Tokyo,JPN,cooling,-0.8,50,2026-12-09T03:00:00+09:00
+2026-12-09,1,46,yellowknife,Yellowknife,CAN,cooling,-0.8,50,2026-12-09T01:00:00-06:00
+2026-12-09,1,47,amsterdam,Amsterdam,NLD,warming,0.7,50,2026-12-09T04:00:00+01:00
+2026-12-09,1,48,helsinki,Helsinki,FIN,cooling,-0.7,50,2026-12-09T20:00:00+02:00
+2026-12-09,1,49,vienna,Vienna,AUT,cooling,-0.6,50,2026-12-09T22:00:00+01:00
+2026-12-09,1,50,moscow,Moscow,RUS,cooling,-0.5,50,2026-12-09T03:00:00+03:00
+2026-12-09,2,1,windhoek,Windhoek,NAM,cooling,-10.6,50,2026-12-09T18:00:00+02:00
+2026-12-09,2,2,los_angeles,Los Angeles,USA,warming,6.9,50,2026-12-09T10:00:00-08:00
+2026-12-09,2,3,kuala_lumpur,Kuala Lumpur,MYS,cooling,-6.3,50,2026-12-09T16:00:00+08:00
+2026-12-09,2,4,brasilia,Brasilia,BRA,warming,6.2,50,2026-12-09T09:00:00-03:00
+2026-12-09,2,5,athens,Athens,GRC,warming,6.0,50,2026-12-09T10:00:00+02:00
+2026-12-09,2,6,phoenix,Phoenix,USA,warming,5.8,50,2026-12-09T11:00:00-07:00
+2026-12-09,2,7,mumbai,Mumbai,IND,warming,5.6,50,2026-12-09T10:30:00+05:30
+2026-12-09,2,8,conakry,Conakry,GIN,warming,5.5,50,2026-12-09T10:00:00+00:00
+2026-12-09,2,9,bogor,Bogor,IDN,cooling,-5.4,50,2026-12-09T14:00:00+07:00
+2026-12-09,2,10,denver,Denver,USA,warming,5.4,50,2026-12-09T09:00:00-07:00
+2026-12-09,2,11,sofia,Sofia,BGR,cooling,-5.3,50,2026-12-09T18:00:00+02:00
+2026-12-09,2,12,cape_town,Cape Town,ZAF,warming,5.2,50,2026-12-09T11:00:00+02:00
+2026-12-09,2,13,jaipur,Jaipur,IND,warming,5.1,50,2026-12-09T10:30:00+05:30
+2026-12-09,2,14,darwin,Darwin,AUS,warming,5.0,50,2026-12-09T10:30:00+09:30
+2026-12-09,2,15,buenos_aires,Buenos Aires,ARG,cooling,-4.9,50,2026-12-09T20:00:00-03:00
+2026-12-09,2,16,accra,Accra,GHA,warming,4.8,50,2026-12-09T10:00:00+00:00
+2026-12-09,2,17,singapore,Singapore,SGP,warming,4.6,50,2026-12-09T10:00:00+08:00
+2026-12-09,2,18,ulaanbaatar,Ulaanbaatar,MNG,warming,4.6,50,2026-12-09T12:00:00+08:00
+2026-12-09,2,19,brisbane,Brisbane,AUS,cooling,-4.5,50,2026-12-09T19:00:00+10:00
+2026-12-09,2,20,chittagong,Chittagong,BGD,warming,4.5,50,2026-12-09T09:00:00+06:00
+2026-12-09,2,21,rome,Rome,ITA,warming,4.3,50,2026-12-09T12:00:00+01:00
+2026-12-09,2,22,iquitos,Iquitos,PER,cooling,-3.9,50,2026-12-09T18:00:00-05:00
+2026-12-09,2,23,jakarta,Jakarta,IDN,cooling,-3.9,50,2026-12-09T14:00:00+07:00
+2026-12-09,2,24,sharjah,Sharjah,ARE,warming,3.9,50,2026-12-09T10:00:00+04:00
+2026-12-09,2,25,abu_dhabi,Abu Dhabi,ARE,warming,3.8,50,2026-12-09T11:00:00+04:00
+2026-12-09,2,26,lisbon,Lisbon,PRT,warming,3.8,50,2026-12-09T12:00:00+00:00
+2026-12-09,2,27,nairobi,Nairobi,KEN,cooling,-3.8,50,2026-12-09T17:00:00+03:00
+2026-12-09,2,28,kupang,Kupang,IDN,warming,3.7,50,2026-12-09T09:00:00+08:00
+2026-12-09,2,29,bangkok,Bangkok,THA,warming,3.6,50,2026-12-09T10:00:00+07:00
+2026-12-09,2,30,chicago,Chicago,USA,warming,3.6,50,2026-12-09T11:00:00-06:00
+2026-12-09,2,31,miami,Miami,USA,warming,3.5,50,2026-12-09T10:00:00-05:00
+2026-12-09,2,32,melbourne,Melbourne,AUS,warming,3.1,50,2026-12-09T09:00:00+11:00
+2026-12-09,2,33,jeddah,Jeddah,SAU,warming,2.9,50,2026-12-09T10:00:00+03:00
+2026-12-09,2,34,auckland,Auckland,NZL,warming,2.8,50,2026-12-09T09:00:00+13:00
+2026-12-09,2,35,riyadh,Riyadh,SAU,cooling,-2.7,50,2026-12-09T00:00:00+03:00
+2026-12-09,2,36,toronto,Toronto,CAN,warming,2.5,50,2026-12-09T11:00:00-05:00
+2026-12-09,2,37,yakutsk,Yakutsk,RUS,cooling,-2.0,50,2026-12-09T21:00:00+09:00
+2026-12-09,2,38,kiruna,Kiruna,SWE,cooling,-1.9,50,2026-12-09T01:00:00+01:00
+2026-12-09,2,39,manaus,Manaus,BRA,warming,1.9,50,2026-12-09T11:00:00-04:00
+2026-12-09,2,40,tokyo,Tokyo,JPN,cooling,-1.6,50,2026-12-09T00:00:00+09:00
+2026-12-09,2,41,houston,Houston,USA,cooling,-1.5,50,2026-12-09T18:00:00-06:00
+2026-12-09,2,42,amsterdam,Amsterdam,NLD,warming,1.4,50,2026-12-09T05:00:00+01:00
+2026-12-09,2,43,yellowknife,Yellowknife,CAN,cooling,-1.4,50,2026-12-09T01:00:00-06:00
+2026-12-09,2,44,shanghai,Shanghai,CHN,warming,1.2,50,2026-12-09T12:00:00+08:00
+2026-12-09,2,45,tromso,Tromso,NOR,cooling,-1.2,50,2026-12-09T07:00:00+01:00
+2026-12-09,2,46,london,London,GBR,cooling,-1.1,50,2026-12-09T22:00:00+00:00
+2026-12-09,2,47,helsinki,Helsinki,FIN,warming,1.0,50,2026-12-09T23:00:00+02:00
+2026-12-09,2,48,fairbanks,Fairbanks,USA,cooling,-0.8,50,2026-12-09T07:00:00-09:00
+2026-12-09,2,49,moscow,Moscow,RUS,cooling,-0.8,50,2026-12-09T17:00:00+03:00
+2026-12-09,2,50,vienna,Vienna,AUT,cooling,-0.8,50,2026-12-09T22:00:00+01:00
+2026-12-09,3,1,windhoek,Windhoek,NAM,cooling,-11.4,50,2026-12-09T18:00:00+02:00
+2026-12-09,3,2,los_angeles,Los Angeles,USA,warming,9.3,50,2026-12-09T10:00:00-08:00
+2026-12-09,3,3,phoenix,Phoenix,USA,warming,8.6,50,2026-12-09T12:00:00-07:00
+2026-12-09,3,4,athens,Athens,GRC,warming,8.2,50,2026-12-09T11:00:00+02:00
+2026-12-09,3,5,brasilia,Brasilia,BRA,warming,7.9,50,2026-12-09T10:00:00-03:00
+2026-12-09,3,6,conakry,Conakry,GIN,warming,7.6,50,2026-12-09T11:00:00+00:00
+2026-12-09,3,7,cape_town,Cape Town,ZAF,warming,7.5,50,2026-12-09T12:00:00+02:00
+2026-12-09,3,8,mumbai,Mumbai,IND,warming,7.4,50,2026-12-09T11:30:00+05:30
+2026-12-09,3,9,jaipur,Jaipur,IND,warming,7.3,50,2026-12-09T11:30:00+05:30
+2026-12-09,3,10,accra,Accra,GHA,warming,7.1,50,2026-12-09T10:00:00+00:00
+2026-12-09,3,11,sofia,Sofia,BGR,cooling,-6.8,50,2026-12-09T19:00:00+02:00
+2026-12-09,3,12,bogor,Bogor,IDN,warming,6.7,50,2026-12-09T09:00:00+07:00
+2026-12-09,3,13,denver,Denver,USA,warming,6.5,50,2026-12-09T09:00:00-07:00
+2026-12-09,3,14,singapore,Singapore,SGP,warming,6.4,50,2026-12-09T10:00:00+08:00
+2026-12-09,3,15,chittagong,Chittagong,BGD,warming,6.3,50,2026-12-09T10:00:00+06:00
+2026-12-09,3,16,rome,Rome,ITA,warming,6.2,50,2026-12-09T12:00:00+01:00
+2026-12-09,3,17,buenos_aires,Buenos Aires,ARG,cooling,-6.1,50,2026-12-09T21:00:00-03:00
+2026-12-09,3,18,kuala_lumpur,Kuala Lumpur,MYS,cooling,-6.1,50,2026-12-09T17:00:00+08:00
+2026-12-09,3,19,darwin,Darwin,AUS,warming,6.0,50,2026-12-09T10:30:00+09:30
+2026-12-09,3,20,ulaanbaatar,Ulaanbaatar,MNG,warming,6.0,50,2026-12-09T12:00:00+08:00
+2026-12-09,3,21,nairobi,Nairobi,KEN,warming,5.5,50,2026-12-09T11:00:00+03:00
+2026-12-09,3,22,abu_dhabi,Abu Dhabi,ARE,warming,5.4,50,2026-12-09T11:00:00+04:00
+2026-12-09,3,23,brisbane,Brisbane,AUS,warming,5.3,50,2026-12-09T08:00:00+10:00
+2026-12-09,3,24,chicago,Chicago,USA,warming,5.3,50,2026-12-09T12:00:00-06:00
+2026-12-09,3,25,lisbon,Lisbon,PRT,warming,5.3,50,2026-12-09T12:00:00+00:00
+2026-12-09,3,26,sharjah,Sharjah,ARE,warming,5.3,50,2026-12-09T11:00:00+04:00
+2026-12-09,3,27,iquitos,Iquitos,PER,cooling,-5.0,50,2026-12-09T18:00:00-05:00
+2026-12-09,3,28,kupang,Kupang,IDN,warming,5.0,50,2026-12-09T09:00:00+08:00
+2026-12-09,3,29,bangkok,Bangkok,THA,warming,4.8,50,2026-12-09T11:00:00+07:00
+2026-12-09,3,30,jakarta,Jakarta,IDN,cooling,-4.5,50,2026-12-09T15:00:00+07:00
+2026-12-09,3,31,miami,Miami,USA,warming,4.5,50,2026-12-09T10:00:00-05:00
+2026-12-09,3,32,auckland,Auckland,NZL,warming,4.2,50,2026-12-09T10:00:00+13:00
+2026-12-09,3,33,riyadh,Riyadh,SAU,cooling,-4.2,50,2026-12-09T00:00:00+03:00
+2026-12-09,3,34,melbourne,Melbourne,AUS,warming,4.0,50,2026-12-09T10:00:00+11:00
+2026-12-09,3,35,jeddah,Jeddah,SAU,warming,3.8,50,2026-12-09T11:00:00+03:00
+2026-12-09,3,36,toronto,Toronto,CAN,warming,3.4,50,2026-12-09T12:00:00-05:00
+2026-12-09,3,37,manaus,Manaus,BRA,warming,2.8,50,2026-12-09T11:00:00-04:00
+2026-12-09,3,38,kiruna,Kiruna,SWE,cooling,-2.5,50,2026-12-09T01:00:00+01:00
+2026-12-09,3,39,tokyo,Tokyo,JPN,cooling,-2.5,50,2026-12-09T00:00:00+09:00
+2026-12-09,3,40,amsterdam,Amsterdam,NLD,warming,2.0,50,2026-12-09T05:00:00+01:00
+2026-12-09,3,41,houston,Houston,USA,cooling,-2.0,50,2026-12-09T18:00:00-06:00
+2026-12-09,3,42,yellowknife,Yellowknife,CAN,cooling,-2.0,50,2026-12-09T02:00:00-06:00
+2026-12-09,3,43,yakutsk,Yakutsk,RUS,cooling,-1.9,50,2026-12-09T21:00:00+09:00
+2026-12-09,3,44,tromso,Tromso,NOR,cooling,-1.5,50,2026-12-09T07:00:00+01:00
+2026-12-09,3,45,london,London,GBR,cooling,-1.4,50,2026-12-09T23:00:00+00:00
+2026-12-09,3,46,helsinki,Helsinki,FIN,cooling,-1.3,50,2026-12-09T10:00:00+02:00
+2026-12-09,3,47,shanghai,Shanghai,CHN,warming,1.3,50,2026-12-09T13:00:00+08:00
+2026-12-09,3,48,fairbanks,Fairbanks,USA,cooling,-1.2,50,2026-12-09T08:00:00-09:00
+2026-12-09,3,49,moscow,Moscow,RUS,cooling,-1.0,50,2026-12-09T18:00:00+03:00
+2026-12-09,3,50,vienna,Vienna,AUT,cooling,-1.0,50,2026-12-09T23:00:00+01:00
