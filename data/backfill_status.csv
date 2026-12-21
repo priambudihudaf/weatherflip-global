@@ -118,4 +118,4 @@ month,start,end,completed_city_days,expected_city_days,missing_city_days,status
 2026-09,2026-09-01,2026-09-30,1500,1500,0,complete
 2026-10,2026-10-01,2026-10-31,1550,1550,0,complete
 2026-11,2026-11-01,2026-11-30,1500,1500,0,complete
-2026-12,2026-12-01,2026-12-16,800,800,0,complete
+2026-12,2026-12-01,2026-12-17,850,850,0,complete
