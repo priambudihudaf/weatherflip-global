@@ -1,23 +1,23 @@
 # Latest WeatherFlip report
 
-Local date: 2026-12-21 | Cities available: 50/50
+Local date: 2026-12-22 | Cities available: 50/50
 
 Model estimates; local dates are not simultaneous. Provisional climate groups.
 
 | Window | Rank | City | Direction | Change (°C) | Local end |
 |---|---:|---|---|---:|---|
-| 1h | 1 | Melbourne | warming | 5.7 | 2026-12-21T11:00:00+11:00 |
-| 1h | 2 | Windhoek | cooling | -5.4 | 2026-12-21T19:00:00+02:00 |
-| 1h | 3 | Denver | warming | 4.7 | 2026-12-21T11:00:00-07:00 |
-| 1h | 4 | Conakry | warming | 3.9 | 2026-12-21T12:00:00+00:00 |
-| 1h | 5 | Buenos Aires | cooling | -3.5 | 2026-12-21T21:00:00-03:00 |
-| 2h | 1 | Melbourne | warming | 10.5 | 2026-12-21T11:00:00+11:00 |
-| 2h | 2 | Denver | warming | 8.1 | 2026-12-21T11:00:00-07:00 |
-| 2h | 3 | Windhoek | cooling | -7.1 | 2026-12-21T20:00:00+02:00 |
-| 2h | 4 | Conakry | warming | 6.5 | 2026-12-21T10:00:00+00:00 |
-| 2h | 5 | Ulaanbaatar | warming | 5.5 | 2026-12-21T12:00:00+08:00 |
-| 3h | 1 | Melbourne | warming | 13.3 | 2026-12-21T11:00:00+11:00 |
-| 3h | 2 | Denver | warming | 11.7 | 2026-12-21T11:00:00-07:00 |
-| 3h | 3 | Conakry | warming | 9.6 | 2026-12-21T12:00:00+00:00 |
-| 3h | 4 | Windhoek | cooling | -8.4 | 2026-12-21T21:00:00+02:00 |
-| 3h | 5 | Phoenix | warming | 7.9 | 2026-12-21T11:00:00-07:00 |
+| 1h | 1 | Conakry | warming | 4.8 | 2026-12-22T09:00:00+00:00 |
+| 1h | 2 | Singapore | cooling | -4.6 | 2026-12-22T15:00:00+08:00 |
+| 1h | 3 | Windhoek | warming | 3.6 | 2026-12-22T08:00:00+02:00 |
+| 1h | 4 | Jeddah | warming | 3.4 | 2026-12-22T10:00:00+03:00 |
+| 1h | 5 | Jaipur | warming | 3.2 | 2026-12-22T09:30:00+05:30 |
+| 2h | 1 | Conakry | warming | 7.5 | 2026-12-22T10:00:00+00:00 |
+| 2h | 2 | Ulaanbaatar | warming | 6.2 | 2026-12-22T12:00:00+08:00 |
+| 2h | 3 | Sharjah | warming | 6.0 | 2026-12-22T10:00:00+04:00 |
+| 2h | 4 | Jeddah | warming | 5.8 | 2026-12-22T10:00:00+03:00 |
+| 2h | 5 | Mumbai | warming | 5.8 | 2026-12-22T10:30:00+05:30 |
+| 3h | 1 | Conakry | warming | 9.8 | 2026-12-22T11:00:00+00:00 |
+| 3h | 2 | Ulaanbaatar | warming | 8.4 | 2026-12-22T12:00:00+08:00 |
+| 3h | 3 | Jaipur | warming | 7.8 | 2026-12-22T11:30:00+05:30 |
+| 3h | 4 | Mumbai | warming | 7.8 | 2026-12-22T11:30:00+05:30 |
+| 3h | 5 | Jeddah | warming | 7.6 | 2026-12-22T11:00:00+03:00 |
